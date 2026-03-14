@@ -1,0 +1,92 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-03-14T19:25:00Z",
+  "description": "FiberQuest MVP Games Database - 3 Core Games",
+  "games": [
+    {
+      "id": "pokefr",
+      "title": "Pokémon Fire Red",
+      "system": "gba",
+      "year": 2004,
+      "publisher": "Nintendo/Game Freak",
+      "description": "Classic Pokémon adventure on Game Boy Advance. Speedrun tournament - complete the game in under 3 hours.",
+      "imageUrl": "images/covers/pokefr.jpg",
+      "screenshotUrl": "images/screenshots/pokefr-battle.jpg",
+      "thumbnailUrl": "images/thumbs/pokefr.jpg",
+      "validCRCs": [
+        "12345abc",
+        "67890def"
+      ],
+      "expectedExtensions": [
+        ".gba",
+        ".zip"
+      ],
+      "validator": "pokefr",
+      "retroarchCore": "mgba_libretro.so",
+      "maxPlayers": 1,
+      "tournament": {
+        "type": "speedrun",
+        "objective": "Complete the game in under 3 hours",
+        "scoringMethod": "completion_time",
+        "prizePool": "100 CKB"
+      }
+    },
+    {
+      "id": "mk2",
+      "title": "Mortal Kombat II",
+      "system": "snes",
+      "year": 1993,
+      "publisher": "Acclaim",
+      "description": "Classic 1v1 fighting game tournament. Win by KO count.",
+      "imageUrl": "images/covers/mk2.jpg",
+      "screenshotUrl": "images/screenshots/mk2-battle.jpg",
+      "thumbnailUrl": "images/thumbs/mk2.jpg",
+      "validCRCs": [
+        "abcd1234",
+        "efgh5678"
+      ],
+      "expectedExtensions": [
+        ".smc",
+        ".zip"
+      ],
+      "validator": "mk2",
+      "retroarchCore": "snes9x_libretro.so",
+      "maxPlayers": 2,
+      "tournament": {
+        "type": "vs",
+        "objective": "1v1 match - win by KO",
+        "scoringMethod": "win_count",
+        "prizePool": "50 CKB"
+      }
+    },
+    {
+      "id": "mk64",
+      "title": "Mario Kart 64",
+      "system": "n64",
+      "year": 1996,
+      "publisher": "Nintendo",
+      "description": "Racing tournament - 3 laps, fastest time wins. Up to 4 players.",
+      "imageUrl": "images/covers/mk64.jpg",
+      "screenshotUrl": "images/screenshots/mk64-race.jpg",
+      "thumbnailUrl": "images/thumbs/mk64.jpg",
+      "validCRCs": [
+        "aaaa1111",
+        "bbbb2222"
+      ],
+      "expectedExtensions": [
+        ".z64",
+        ".n64",
+        ".zip"
+      ],
+      "validator": "mk64",
+      "retroarchCore": "mupen64plus_libretro.so",
+      "maxPlayers": 4,
+      "tournament": {
+        "type": "race",
+        "objective": "3 laps - fastest time wins",
+        "scoringMethod": "race_time",
+        "prizePool": "75 CKB"
+      }
+    }
+  ]
+}
